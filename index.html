@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=display" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <span>Nova</span>
+    </div>
+
+    <button class="new-chat" id="newChat" type="button">
+      <span>＋</span>
+      New conversation
+    </button>
+
+    <nav class="history" aria-label="Conversation history">
+      <p class="history-label">Today</p>
+      <button class="history-item active" type="button">Product launch ideas</button>
+      <button class="history-item" type="button">Write a launch email</button>
+      <button class="history-item" type="button">Analyze campaign data</button>
+
+      <p class="history-label">Yesterday</p>
+      <button class="history-item" type="button">Python quickstart guide</button>
+      <button class="history-item" type="button">Weekly planning notes</button>
+    </nav>
+
+    <div class="profile">
+      <div class="profile-avatar">JM</div>
+      <div>
+        <strong>Jamie Morgan</strong>
+        <span>Pro plan</span>
+      </div>
+      <button type="button" aria-label="Profile menu">•••</button>
+    </div>
+  </aside>
+
+  <main class="chat-shell">
+    <header class="topbar">
+      <div class="mobile-brand"><div class="brand-mark">N</div><span>Nova</span></div>
+      <button class="model-select" type="button">
+        Nova 2 <span>⌄</span>
+      </button>
+      <div class="top-actions">
+        <button type="button" aria-label="Share conversation">↗</button>
+        <button type="button" aria-label="More options">•••</button>
+      </div>
+    </header>
+
+    <section class="chat" id="chat" aria-live="polite">
+      <div class="welcome">
+        <div class="nova-orb">
+          <span></span>
+        </div>
+        <h1>How can I help you today?</h1>
+        <p>Ask a question, start a project, or explore an idea.</p>
+      </div>
+
+      <div class="suggestions">
+        <button type="button" data-prompt="Plan a launch strategy for a new mobile app">
+          <span class="suggestion-icon violet">✦</span>
+          <strong>Plan a project</strong>
+          <small>Create a clear roadmap</small>
+        </button>
+        <button type="button" data-prompt="Brainstorm creative campaign ideas for a sustainable brand">
+          <span class="suggestion-icon blue">◎</span>
+          <strong>Explore ideas</strong>
+          <small>Start with fresh inspiration</small>
+        </button>
+        <button type="button" data-prompt="Help me write a concise, persuasive product description">
+          <span class="suggestion-icon peach">✎</span>
+          <strong>Write with me</strong>
+          <small>Shape a polished draft</small>
+        </button>
+        <button type="button" data-prompt="Explain a difficult topic in simple terms">
+          <span class="suggestion-icon green">◫</span>
+          <strong>Learn something</strong>
+          <small>Make any topic clear</small>
+        </button>
+      </div>
+    </section>
+
+    <div class="composer-wrap">
+      <form class="composer" id="composer">
+        <textarea id="message" rows="1" placeholder="Message Nova" aria-label="Message Nova"></textarea>
+        <div class="composer-actions">
+          <button class="attach" type="button" aria-label="Attach file">＋</button>
+          <button class="send" id="send" type="submit" aria-label="Send message">↑</button>
+        </div>
+      </form>
+      <p class="disclaimer">Nova can make mistakes. Check important information.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
